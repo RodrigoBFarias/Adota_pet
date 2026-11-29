@@ -27,15 +27,6 @@ npx expo install @react-navigation/native @react-navigation/native-stack @react-
 npx expo start
 ```
 
-## Fotos dos pets
-
-As fotos ficam no campo `image` de cada pet em `src/data/pets.ts` (e o banner em `BANNER_IMAGE`).
-
-- **Foto local (recomendado, funciona sem internet):** salve o arquivo em `assets/pets/` e use
-  `image: require('../../assets/pets/thor.jpg'),`
-- **Link da internet:** `image: 'https://site.com/foto.jpg',` (o link precisa abrir direto a imagem).
-
-Se uma imagem falhar, o app mostra uma patinha no lugar.
 
 ## Roteiro de demonstração
 
