@@ -1,0 +1,7 @@
+Coloque aqui as fotos dos pets (JPG ou PNG), por exemplo:
+  thor.jpg, luna.jpg, mel.jpg, bob.jpg, nina.jpg, pipoca.jpg, fred.jpg, amora.jpg, banner.png
+
+Depois, em src/data/pets.ts, troque a linha "image:" do pet por:
+  image: require('../../assets/pets/thor.jpg'),
+
+Use nomes sem espaço e sem acento. Fotos quadradas de ~800x800 px ficam ótimas.
